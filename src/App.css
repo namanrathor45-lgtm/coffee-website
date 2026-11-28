@@ -1,0 +1,113 @@
+#fast{
+  margin: 0;
+  width: 100%;
+  min-height: 220px;
+  text-align: center;
+  padding: 10px 20px 14px;
+  position: relative;
+  border: 1px solid gray;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#fast img{
+  width: 150px;
+  height: 140px;
+  object-fit: contain;
+  border-radius: 15px;
+  filter: drop-shadow(16px 18px 12px rgba(0, 0, 0, 0.65));
+  transform: perspective(600px) rotateY(-8deg) rotateX(3deg);
+  transition: transform 0.5s ease, filter 0.5s ease;
+  margin: 0 0 2px;
+}
+#fast img:hover{
+  filter: drop-shadow(20px 22px 14px rgba(0, 0, 0, 0.75));
+  transform: perspective(600px) rotateY(8deg) rotateX(-3deg) scale(1.08);
+}
+a{
+  text-decoration: none;
+  color: rgb(242, 91, 91);
+  display: inline-block;
+  margin: 0 25px;
+  padding-top: 20px;
+
+}
+#third{
+  width: 800px;
+  height: 300px;
+  overflow: hidden;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+.line1{
+  font-size: 18px;
+  padding-left: 350px;
+  margin: 0;
+  color: rgb(163, 73, 73);
+  text-align: center;
+}
+#nam{
+  font-size: 16px;
+  margin: 8px 8px 0;
+  padding-left: 350px;
+  color: rgb(163, 73, 73);
+   text-align: center;
+}
+#namn{
+  font-size: 16px;
+  margin: 8px 8px 0;
+  padding-left: 350px;
+  color: rgb(163, 73, 73);
+   text-align: center;
+}
+#aman{
+  font-size: 16px;
+  margin: 8px 8px 0;
+  padding-left: 350px;
+  color: rgb(163, 73, 73);
+   text-align: center;
+}
+h2{
+  padding-left: 350px;
+  color: rgb(201, 35, 79);
+   text-align: center; 
+}
+#new{
+  min-height: 100vh;
+  width: 100%;
+  background-image: url('../me.png');
+   overflow: hidden;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-top: 20px;
+  object-fit: cover;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  border-left: 1px solid gray;
+  border-right: 1px solid gray;
+  border-bottom: 1px solid gray;
+  box-sizing: border-box;
+
+}
+#srcound{
+  border-left: 2px;
+}
+h1{
+  color: rgb(234, 85, 85);
+  margin: 4px 0 0;
+  font-size: 30px;
+}
+.offer-lines button{
+  background: #741b1b;
+  margin-top: 30px;
+  margin-left: 330px;
+  border-radius: 20px;
+  color: aliceblue;
+
+
+}

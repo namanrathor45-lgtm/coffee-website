@@ -1,0 +1,97 @@
+h1{
+    color: rgb(218, 56, 94);
+}
+#for{
+    height: 200px;
+    width: 100%; border:
+    1px solid gray;
+    border-radius: 20px;
+    margin-right: 500px;
+
+}
+#for img{
+    height: 100px;
+    width: 120px;
+    padding-top: 20px;
+    margin-left: 520px;
+}
+#for h1{
+    padding-left: 435px;
+
+}
+#full{
+    color: black;
+    padding-left: 300px;
+}
+#full h1{
+    color: rgb(4, 4, 4);
+    padding-top: 20px;
+    padding-right: 80px;
+
+}
+#oo{
+    color: brown;
+    padding-left: 170px;
+}
+#ii{
+    color: brown;
+    padding-left: 220px;
+}
+#aa{
+    color: brown;
+     padding-left: 100px;
+}
+#ee{
+     color: brown;
+     padding-left: 250px;
+}
+#ff{
+     padding-left: 150px;
+     color: brown;
+     padding-bottom: 4;
+}
+#suo{
+    height: 500px;
+    width: 1180px;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row-reverse;
+    gap: 40px;
+    padding: 20px;
+    box-sizing: border-box;
+    padding-right: 330px;
+}
+#about-text{
+    flex: 1;
+}
+#suo img{
+    height: 300px;
+    width: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-left: 80px;
+    margin-bottom: 50px;
+}
+#one{
+    border-left: 1px solid gray;
+  border-right: 1px solid gray;
+  border-bottom: 1px solid gray;
+  box-sizing: border-box;
+  height: 650px;
+  width: 100%;
+  background-image: url(n.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+}
+#cc{
+    color: brown;
+     padding-left: 45px;
+}
+#suo button{
+    color: #f7f4f4;
+    background: #821d1d;
+    border-radius: 15px;
+    margin-left: 230px;
+}
